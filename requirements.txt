@@ -1,1 +1,15 @@
+fastapi
+uvicorn
+playwright
+httpx
+pandas
+openai
+python-multipart
 pytest
+html2text
+requests
+scikit-learn
+matplotlib
+seaborn
+pillow
+lxml
